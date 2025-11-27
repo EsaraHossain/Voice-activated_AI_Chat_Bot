@@ -1,0 +1,7 @@
+speechrecognition
+pyttsx3
+wikipedia-api
+pywhatkit
+pyaudio
+pywin32
+requests

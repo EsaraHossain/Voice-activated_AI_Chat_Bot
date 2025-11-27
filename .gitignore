@@ -1,0 +1,38 @@
+# Virtual environment
+myenv/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data files
+*.sqlite3
+
+# Secrets/env files
+.env
+
+# Windows
+*.bat
+
+# Optional: Not including large files
+# Add any other folders you don't want to commit
+
